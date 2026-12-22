@@ -8,6 +8,8 @@
 >
 > A forward-secure, post-quantum hybrid protocol for authenticated key exchange and end-to-end (E2E) encrypted messaging, designed for decentralized environments.
 
+**Publication status:** [IACR ePrint preprint 2025/1713](https://eprint.iacr.org/2025/1713). This checkout contains the v0.8 research draft and test vectors. The ePrint record has its own revision history.
+
 ---
 
 ## 📖 Table of Contents
